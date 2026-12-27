@@ -237,6 +237,7 @@ export default function SupportPage() {
           <a href={BUYMEACOFFEE_URL} target="_blank" rel="noopener noreferrer">
             Buy Me a Coffee
           </a>
+          <a href="https://codebykerem.com" target="_blank" rel="noopener">Made by Kerem</a>
           <span>© 2026</span>
         </div>
       </footer>

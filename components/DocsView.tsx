@@ -335,6 +335,10 @@ export default function DocsView({
               dangerouslySetInnerHTML={{ __html: activeDoc.htmlContent }}
             />
           </DocsClientWrapper>
+
+          <footer style={{ marginTop: 64, paddingTop: 24, borderTop: '1px solid var(--line-hairline)', fontSize: 'var(--text-sm)', color: 'var(--text-muted)' }}>
+            <a href="https://codebykerem.com" target="_blank" rel="noopener">Made by Kerem</a>
+          </footer>
         </main>
 
         {/* Right Sidebar - On this page (TOC) */}

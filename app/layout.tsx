@@ -177,6 +177,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MJD6B282" />
         <script
           id="gtag-and-a11y-init"
           dangerouslySetInnerHTML={{
@@ -184,6 +185,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               window.gtag = gtag;
+              gtag('js', new Date());
+              dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
               (function(){
                 function mark(root){
                   if(!root) return;

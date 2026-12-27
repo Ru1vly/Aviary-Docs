@@ -268,6 +268,7 @@ export default function AviaryHome() {
           <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Issues</a>
           <a href={SPONSORS_URL} target="_blank" rel="noopener noreferrer">Sponsor</a>
           <a href={BUYMEACOFFEE_URL} target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+          <a href="https://codebykerem.com" target="_blank" rel="noopener">Made by Kerem</a>
           <span>© 2026</span>
         </div>
       </footer>
